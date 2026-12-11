@@ -1,0 +1,43 @@
+THỎA THUẬN CẤP PHÉP NGƯỜI DÙNG CUỐI (EULA) - PHẦN MỀM LOTUSTKB
+Phiên bản điều khoản: 1.0 (Hiệu lực từ: 11/2026)
+Tác giả / Chủ sở hữu bản quyền: Mai Văn Sanyor
+===============================================
+
+XIN VUI LÒNG ĐỌC KỸ CÁC ĐIỀU KHOẢN DƯỚI ĐÂY TRƯỚC KHI CÀI ĐẶT HOẶC SỬ DỤNG PHẦN MỀM.
+
+Bằng việc xác nhận đồng ý, cài đặt, sao chép hoặc sử dụng phần mềm LotusTKB (sau đây gọi tắt là "Phần mềm"), bạn xác nhận đã đọc, hiểu rõ và đồng ý chịu sự ràng buộc của Thỏa thuận này. Nếu không đồng ý với bất kỳ điều khoản nào, vui lòng dừng cài đặt và gỡ bỏ Phần mềm khỏi thiết bị.
+
+1. PHẠM VI CẤP PHÉP SỬ DỤNG PHI THƯƠNG MẠI
+- Cấp phép miễn phí cho giáo dục: Tác giả cấp cho bạn quyền sử dụng Phần mềm không độc quyền, không thu phí và không thể chuyển nhượng để phục vụ công tác chuyên môn nội bộ tại trường phổ thông, cơ sở giáo dục hoặc nhu cầu cá nhân phi lợi nhuận.
+- Nghiêm cấm thương mại hóa: Tuyệt đối không sử dụng Phần mềm (trực tiếp hoặc gián tiếp) cho mục đích kinh doanh, dịch vụ xếp thời khóa biểu thu phí, bán lại, cho thuê hoặc khai thác thương mại dưới mọi hình thức khi chưa có sự chấp thuận bằng văn bản của tác giả.
+
+2. QUYỀN SỞ HỮU TRÍ TUỆ & THƯ VIỆN BÊN THỨ BA
+- Quyền sở hữu của tác giả: Mã nguồn ứng dụng LotusTKB, thuật toán xếp lịch do tác giả xây dựng, giao diện, biểu tượng (logo), cấu trúc định dạng tệp và tài liệu hướng dẫn thuộc quyền sở hữu trí tuệ của tác giả Mai Văn Sanyor, được bảo hộ theo Luật Sở hữu trí tuệ Việt Nam và các điều ước quốc tế liên quan.
+- Thành phần bên thứ ba: Phần mềm có sử dụng một số thư viện nền và công cụ mã nguồn mở (.NET Desktop Runtime, ClosedXML, Markdig.Wpf, QuestPDF...) thuộc bản quyền của các chủ sở hữu tương ứng theo giấy phép đi kèm từng thành phần.
+- Các hành vi bị nghiêm cấm đối với Phần mềm:
+  + Dịch ngược (decompile), tháo rời (disassemble), giải mã (reverse engineering) hoặc can thiệp làm sai lệch cấu trúc thực thi của Phần mềm, trừ trường hợp pháp luật có quy định bắt buộc khác.
+  + Sao chép, chỉnh sửa, đóng gói lại, phân phối lại dưới tên cá nhân/tổ chức khác hoặc xóa bỏ, che khuất thông tin bản quyền, tên tác giả hiển thị trong Phần mềm.
+
+3. QUYỀN RIÊNG TƯ & AN TOÀN DỮ LIỆU
+- Không thu thập dữ liệu người dùng: Phần mềm xử lý dữ liệu hoàn toàn cục bộ trên máy tính của bạn; tác giả không thu thập, lưu trữ hay truyền tải dữ liệu cá nhân, dữ liệu giáo viên, học sinh hay tệp thời khóa biểu (.ltkb) về máy chủ của tác giả hoặc bên thứ ba.
+- Kết nối kiểm tra cập nhật: Khi tính năng kiểm tra phiên bản được sử dụng, Phần mềm chỉ tải thông tin thông báo phiên bản mới ở chế độ chỉ đọc mà không gửi kèm dữ liệu nhận dạng cá nhân hay dữ liệu chuyên môn của nhà trường.
+- Cam kết mã sạch: Bản phát hành chính thức từ tác giả không chứa mã độc, phần mềm gián điệp hay quảng cáo. Người dùng cần tải Phần mềm từ kênh phát hành chính thức của tác giả để tránh nguy cơ tệp cài đặt bị bên thứ ba chỉnh sửa.
+
+4. TINH THẦN THIỆN CHÍ & QUYỀN THU HỒI QUYỀN SỬ DỤNG
+- Cấp phép dựa trên sự tôn trọng lẫn nhau: Phần mềm được cung cấp miễn phí và không áp dụng khóa kích hoạt kỹ thuật trên tinh thần tin tưởng, thiện chí và tôn trọng lẫn nhau giữa tác giả với cộng đồng giáo dục.
+- Tự động chấm dứt khi vi phạm: Quyền sử dụng miễn phí theo Thỏa thuận này phụ thuộc vào việc bạn tuân thủ đầy đủ các điều khoản đã nêu. Quyền này sẽ chấm dứt nếu bạn sử dụng Phần mềm sai mục đích phi thương mại (Mục 1) hoặc xâm phạm quyền sở hữu trí tuệ (Mục 2).
+- Quyền từ chối và thu hồi của tác giả: Tác giả bảo lưu quyền từ chối cấp phép, ngừng cung cấp hoặc thu hồi quyền sử dụng Phần mềm đối với bất kỳ cá nhân, tập thể hay tổ chức nào vi phạm Thỏa thuận này, sử dụng sai mục đích, hoặc có hành vi xúc phạm danh dự, uy tín của tác giả.
+- Hiệu lực sau khi thu hồi: Kể từ thời điểm tác giả gửi thông báo từ chối hoặc thu hồi quyền sử dụng (bằng văn bản, thư điện tử hoặc thông báo từ kênh phát hành chính thức của tác giả), quyền sử dụng Phần mềm đối với bên liên quan không còn hiệu lực. Mọi hành vi tiếp tục cài đặt, sao chép hoặc sử dụng Phần mềm sau thời điểm thông báo đều được xem là sử dụng không có sự cho phép của chủ sở hữu quyền tác giả, và tác giả có quyền yêu cầu ngừng sử dụng hoặc khiếu nại theo quy định pháp luật về Sở hữu trí tuệ.
+
+5. GÓP Ý, BÁO LỖI & GIỚI HẠN HỖ TRỢ
+- Phản hồi và góp ý: Mọi báo lỗi kỹ thuật hoặc đề xuất cải tiến xin gửi về email: mvsanyor@gmail.com.
+- Cập nhật & hỗ trợ tự nguyện: Phần mềm được phát triển tự nguyện ngoài giờ công tác chuyên môn chính, vì vậy tác giả không có nghĩa vụ bắt buộc phải cung cấp hỗ trợ kỹ thuật trực tiếp cho từng đơn vị hoặc phát hành bản cập nhật theo lịch cố định. Người dùng vui lòng tham khảo tài liệu hướng dẫn tích hợp sẵn trong Phần mềm.
+
+6. TRÁCH NHIỆM KIỂM TRA DỮ LIỆU & GIỚI HẠN TRÁCH NHIỆM PHÁP LÝ
+- Cung cấp theo nguyên trạng: Do được cung cấp hoàn toàn miễn phí vì cộng đồng, Phần mềm được bàn giao theo tình trạng sẵn có ("nguyên trạng"), không kèm theo cam kết bảo đảm tuyệt đối về tính không có lỗi hoặc khả năng đáp ứng mọi quy định đặc thù riêng của từng địa phương.
+- Trách nhiệm tự kiểm tra & sao lưu: Người dùng chịu trách nhiệm tự sao lưu các tệp dữ liệu (.ltkb) và tự rà soát kỹ toàn bộ kết quả thời khóa biểu trước khi ban hành, áp dụng giảng dạy chính thức.
+- Giới hạn bồi thường: Trong phạm vi tối đa được pháp luật Việt Nam cho phép, tác giả không chịu trách nhiệm đối với các thiệt hại gián tiếp, mất dữ liệu ngoài ý muốn hoặc sai sót nghiệp vụ phát sinh từ việc nhập liệu, sự cố phần cứng/hệ điều hành hoặc việc sử dụng kết quả mà chưa qua kiểm tra thực tế.
+
+7. LUẬT ÁP DỤNG & ĐIỀU KHOẢN CHUNG
+- Luật điều chỉnh: Thỏa thuận này được điều chỉnh và giải thích theo pháp luật nước Cộng hòa Xã hội Chủ nghĩa Việt Nam. Nếu bất kỳ nội dung nào của Thỏa thuận bị cơ quan có thẩm quyền tuyên vô hiệu, các nội dung còn lại vẫn giữ nguyên hiệu lực thi hành.
+- Cập nhật điều khoản: Tác giả có thể điều chỉnh Thỏa thuận này trong các phiên bản phát hành mới và sẽ thông báo để người dùng xem, xác nhận lại trước khi tiếp tục sử dụng phiên bản cập nhật đó.
