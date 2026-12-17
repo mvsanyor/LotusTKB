@@ -649,13 +649,13 @@ footer a:hover{text-decoration:underline}
         </div>
       </div>
 
-      <div class="video-guide reveal">
+      <div class="video-guide reveal" id="video-guide" hidden>
         <div class="video-head">
           <div>
             <h3>Video hướng dẫn thực hành trên phần mềm</h3>
             <p>Xem trực tiếp quy trình thao tác từ khâu chuẩn bị dữ liệu đến khi xuất thời khóa biểu.</p>
           </div>
-          <a class="video-link" href="https://www.youtube.com/watch?v=HL0Gkl-ziEk" target="_blank" rel="noopener">Mở trên YouTube ↗</a>
+          <a class="video-link" id="video-link" href="#" target="_blank" rel="noopener">Mở trên YouTube ↗</a>
         </div>
         <div class="win">
           <div class="win-bar">
@@ -665,7 +665,7 @@ footer a:hover{text-decoration:underline}
           </div>
           <div class="video-frame">
             <iframe
-              src="https://www.youtube-nocookie.com/embed/HL0Gkl-ziEk?rel=0"
+              id="video-iframe"
               title="Video hướng dẫn sử dụng phần mềm LotusTKB"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -697,7 +697,7 @@ footer a:hover{text-decoration:underline}
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
           </div>
           <h3>Không thu thập dữ liệu chuyên môn</h3>
-          <p>Phần mềm không thu thập dữ liệu cá nhân hay dữ liệu thời khóa biểu của nhà trường. Khi kết nối kiểm tra cập nhật định kỳ chỉ gửi mã băm ẩn danh thiết bị để đảm bảo phiên bản ổn định và thống kê số máy đang hoạt động.</p>
+          <p>Phần mềm không thu thập dữ liệu cá nhân hay dữ liệu thời khóa biểu của nhà trường. Ứng dụng chỉ kết nối kiểm tra bản cập nhật mới từ kênh phát hành GitHub một cách hoàn toàn ẩn danh để đảm bảo phiên bản luôn ổn định.</p>
         </div>
 
         <div class="card reveal">
@@ -717,7 +717,7 @@ footer a:hover{text-decoration:underline}
   <div class="wrap foot">
     <div>Tác giả: Mai Văn Sanyor · Email: <a href="mailto:mvsanyor@gmail.com">mvsanyor@gmail.com</a></div>
     <div class="foot-links">
-            <a href="./assets/EULA.txt" target="_blank" rel="noopener">Thỏa thuận cấp phép (EULA)</a>
+      <a href="./eula.html">Thỏa thuận cấp phép (EULA)</a>
     </div>
   </div>
 </footer>
@@ -732,6 +732,28 @@ footer a:hover{text-decoration:underline}
 
 <script>
 (function(){
+  // 0. Video hướng dẫn: để trống '' sẽ tự ẩn toàn bộ khối video;
+  //    sau này có video chỉ cần dán link YouTube (vd: 'https://www.youtube.com/watch?v=...' hoặc 'https://youtu.be/...') là tự hiện.
+  var TUTORIAL_VIDEO_URL = '';
+
+  function extractYouTubeId(url){
+    if(!url) return '';
+    var trimmed = String(url).trim();
+    if(/^[a-zA-Z0-9_-]{11}$/.test(trimmed)) return trimmed;
+    var m = trimmed.match(/(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+    return m ? m[1] : '';
+  }
+
+  var videoSection = document.getElementById('video-guide');
+  var videoIframe = document.getElementById('video-iframe');
+  var videoLink = document.getElementById('video-link');
+  var ytId = extractYouTubeId(TUTORIAL_VIDEO_URL);
+  if(videoSection && videoIframe && ytId){
+    videoIframe.src = 'https://www.youtube-nocookie.com/embed/' + ytId + '?rel=0';
+    if(videoLink) videoLink.href = 'https://www.youtube.com/watch?v=' + ytId;
+    videoSection.hidden = false;
+  }
+
   // 1. Đường dẫn ảnh động: tự dò thư mục dự phòng để không die link khi đưa lên GitHub hoặc mở cục bộ
   var baseFolders = ['./assets/image/', './image/', 'assets/image/', 'image/'];
   document.querySelectorAll('img[data-asset]').forEach(function(img){
